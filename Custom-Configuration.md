@@ -15,7 +15,8 @@ The default configuration file with values is as follows:
 		server_key: path.resolve(localCertPath, 'server_key.pem'),
 		root: path.resolve(localCertPath, 'root.pem')
 	}
-}```
+}
+```
 
 Any of these properties can be overridden if trying to connect to a Qlik Sense Repository service that either has either a non-default setup, or if the service is running on a different machine.
 
