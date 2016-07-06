@@ -4,4 +4,4 @@ QRS Interact is a simple javascript library that allows users to send queries to
 
 You can navigate the wiki on the right for instructions on how to get started, install qrs-interact and usage with examples.
 
-Any bugs or feature requests can be added to the issues page [here](https://github.com/eapowertools/qrs-interact/issues).
+Any bugs or feature requests can be added to the issues page [**here**](https://github.com/eapowertools/qrs-interact/issues).
