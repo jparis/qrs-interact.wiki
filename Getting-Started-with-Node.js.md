@@ -11,3 +11,14 @@ Before we get started, you will need a development environment where you can wri
 If you have Qlik Sense Server installed, which means you did *not* download the Node.js standalone installer, you will need to download and install NPM. If you have already ran the Node.js installer, you can skip this step.
 
 First, you must find the latest version of NPM which you can find [**here**](https://github.com/npm/npm/releases). The release tagged `Latest release` with a green tag is the version you want. Scroll down to `Downloads` and click on `Source code (zip)`.
+
+Once you have downloaded the source code, unzip the file to the location that you want to store node at. For example you might have `C:\tools\npm-<version>`. You will then need to add the binary folder to your Windows PATH.
+
+You can do this by:
+ - Start the System Control Panel applet (Start - Settings - Control Panel - System).
+- Select the Advanced tab.
+- Click the Environment Variables button.
+- Under System Variables, select Path, then click Edit.
+- Add your npm binary folder here (example 'c:\tools\npm-3.10.3\bin'). Note that every path in the environment variable should be seperated by a single semicolon.
+
+You can test that npm is working but opening a new windows command prompt and typing in `npm` and hitting enter.
