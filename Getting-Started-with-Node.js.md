@@ -15,7 +15,7 @@ First, you must find the latest version of NPM which you can find [**here**](htt
 Once you have downloaded the source code, unzip the file to the location that you want to store node at. For example you might have `C:\tools\npm-<version>`. You will then need to add the binary folder to your Windows PATH.
 
 You can do this by:
- - Start the System Control Panel applet (Start - Settings - Control Panel - System).
+- Start the System Control Panel applet (Start - Settings - Control Panel - System).
 - Select the Advanced tab.
 - Click the Environment Variables button.
 - Under System Variables, select Path, then click Edit.
