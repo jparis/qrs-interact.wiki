@@ -1,6 +1,7 @@
 To use the qrs-interact module, first you must create a new instance.
 
 `var <variableName> = new qrsInteract(<someHostname>);`
+
 Once you have initialized an instance, GET, POST, PUT, and DELETE all return promises. They can be used as follows.
 
 ```
