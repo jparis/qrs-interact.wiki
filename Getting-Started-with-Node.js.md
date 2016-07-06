@@ -22,3 +22,7 @@ You can do this by:
 - Add your npm binary folder here (example 'c:\tools\npm-3.10.3\bin'). Note that every path in the environment variable should be seperated by a single semicolon.
 
 You can test that npm is working but opening a new windows command prompt and typing in `npm` and hitting enter.
+
+
+####Creating a Node.js module
+The easiest way to get started is to create a Node.js module that will keep track of all your settings and dependencies.
