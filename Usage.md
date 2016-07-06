@@ -34,5 +34,7 @@ instance1.Get('about')
     });
 ```
 
+
 **Advanced Configuration**
+
 It is possible to override the default settings (port number, certificate location, etc), for both custom and remote installs. For more information please visit the [**Custom Configuration**](https://github.com/eapowertools/qrs-interact/wiki/Custom-Configuration) page.
