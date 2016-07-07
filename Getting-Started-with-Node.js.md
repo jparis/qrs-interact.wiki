@@ -12,14 +12,19 @@ If you have Qlik Sense Server installed, which means you did *not* download the 
 
 First, you must find the latest version of NPM which you can find [**here**](https://github.com/npm/npm/releases). The release tagged `Latest release` with a green tag is the version you want. Scroll down to `Downloads` and click on `Source code (zip)`.
 
-Once you have downloaded the source code, unzip the file to the location that you want to store node at. For example you might have `C:\tools\npm-<version>`. You will then need to add the binary folder to your Windows PATH.
+1 - Once you have downloaded the source code, unzip the file and navigate into the `npm-<version>/bin` folder.
+2 - **Copy** the three npm files ('npm', 'npm.cmd`, nad `npm-cli.js`)in to `C:\Program Files\Qlik\Sense\ServiceDispatcher\Node`.
+3 - Create a folder called `node_modules` in `C:\Program Files\Qlik\Sense\ServiceDispatcher\Node`. You will need admin rights to do this.
+4 - **Move** the entire `node-<version>` folder into `node_modules`. The end results should be: `C:\Program Files\Qlik\Sense\ServiceDispatcher\Node\node_modules\npm\` The npm folder should have all the root files from the downloaded source.
+
+After this is all done, you will need to add the `Node` folder to your Windows Path.
 
 You can do this by:
-- Start the System Control Panel applet (Start - Settings - Control Panel - System).
-- Select the Advanced tab.
-- Click the Environment Variables button.
-- Under System Variables, select Path, then click Edit.
-- Add your npm binary folder here (example 'c:\tools\npm-3.10.3\bin'). Note that every path in the environment variable should be seperated by a single semicolon.
+- Opening the `Control Panel` and selecting `System`.
+- Select the `Advanced system settings` on the left.
+- Click the `Environment Variables...` button.
+- Under `System Variables`, select `Path`, then click `Edit`.
+- Add the following folder location `C:\Program Files\Qlik\Sense\ServiceDispatcher\Node`. Note that every path in the environment variable should be separated by a single semicolon, so there should be 1 before and 1 after the folder location.
 
 You can test that npm is working but opening a new windows command prompt and typing in `npm` and hitting enter.
 
