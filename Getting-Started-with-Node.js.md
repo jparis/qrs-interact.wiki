@@ -15,7 +15,7 @@ First, you must find the latest version of NPM which you can find [**here**](htt
 1 - Once you have downloaded the source code, unzip the file and navigate into the `npm-<version>/bin` folder.  
 2 - **Copy** the three npm files (`npm`, `npm.cmd`, nad `npm-cli.js`)in to `C:\Program Files\Qlik\Sense\ServiceDispatcher\Node`.  
 3 - Create a folder called `node_modules` in `C:\Program Files\Qlik\Sense\ServiceDispatcher\Node`. You will need admin rights to do this.  
-4 - **Move** the entire `node-<version>` folder into `node_modules`. The end results should be: `C:\Program Files\Qlik\Sense\ServiceDispatcher\Node\node_modules\npm\` The npm folder should have all the root files from the downloaded source.  
+4 - Rename the downloaded and extracted `npm-<version>` folder to `npm`, then **move** the entire `npm` folder into `node_modules`. The end results should be: `C:\Program Files\Qlik\Sense\ServiceDispatcher\Node\node_modules\npm\` The npm folder should have all the root files from the downloaded source.  
 
 After this is all done, you will need to add the `Node` folder to your Windows Path.
 
@@ -24,7 +24,7 @@ You can do this by:
 - Select the `Advanced system settings` on the left.
 - Click the `Environment Variables...` button.
 - Under `System Variables`, select `Path`, then click `Edit`.
-- Add the following folder location `C:\Program Files\Qlik\Sense\ServiceDispatcher\Node`. Note that every path in the environment variable should be separated by a single semicolon, so there should be 1 before and 1 after the folder location.
+- Add the following folder location `C:\Program Files\Qlik\Sense\ServiceDispatcher\Node\`. Note that every path in the environment variable should be separated by a single semicolon, so there should be 1 before and 1 after the folder location.
 
 You can test that npm is working but opening a new windows command prompt and typing in `npm` and hitting enter.
 
