@@ -21,7 +21,7 @@ Once you have initialized an instance, GET, POST, PUT, and DELETE all return pro
 ```
 var qrsInteract = require('qrs-interact');
 
-var instance1 = new qrsInteract("abc.qlik.com");
+var instance1 = new qrsInteract("localhost");
 
 instance1.Get('about')
     .then(function(result)
@@ -33,6 +33,10 @@ instance1.Get('about')
         console.log(error);
     });
 ```
+
+
+**Debugging**
+In order to debug qrs-interact, you will need to launch VS Code as an Administrator (you can do this by right clicking on the VS Code icon and choosing `Run as administrator`). Once VS Code is open, you can choose the `Debug` menu on the far left, and hit the `play` button beside the word `Debug` at the top left. The output will be displayed in the `Debug Console` at the bottom.
 
 
 **Advanced Configuration**
