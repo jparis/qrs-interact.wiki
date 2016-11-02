@@ -13,6 +13,8 @@ The default configuration file with values is as follows:
 
 Any of these properties can be overridden if trying to connect to a Qlik Sense Repository service that either has either a non-default setup, or if the service is running on a different machine.
 
+Note that, when changing the localCertPath, it expects two files to be present, `client.pem` and `client_key.pem`, if you want a custom certificate name, read the [Custom Certificates] section below.
+
 ###Example
 If you would like to change the default port number, you can use qrs-interact as follows:
 
@@ -28,6 +30,20 @@ var qrsInteractInstance = new qrsInteract(config);
 ```
 
 ###Custom Headers
+If you want custom headers, you can send a headers section in your configuration. If this is done, ALL headers will be overwritten with the exception of `X-Qlik-Xrfkey` as the cross side scripting xrfkey is handled by qrs-interact.
+
+```
+var config = {
+    hostname: 'someHost.domain.com',
+    headers: {
+        'Header1': value1,
+        'Header2': value2
+    }
+}
+```
+
+###Custom Certificates
+If you want a custom certificate path
 If you want custom headers, you can send a headers section in your configuration. If this is done, ALL headers will be overwritten with the exception of `X-Qlik-Xrfkey` as the cross side scripting xrfkey is handled by qrs-interact.
 
 ```
