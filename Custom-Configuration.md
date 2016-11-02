@@ -28,7 +28,7 @@ var qrsInteractInstance = new qrsInteract(config);
 ```
 
 ###Custom Headers
-If you want totally custom headers, you can send a headers section in your configuration. That said, ALL headers will be overwritten with the exception of `X-Qlik-Xrfkey`.
+If you want custom headers, you can send a headers section in your configuration. If this is done, ALL headers will be overwritten with the exception of `X-Qlik-Xrfkey` as the cross side scripting xrfkey is handled by qrs-interact.
 
 ```
 var config = {
