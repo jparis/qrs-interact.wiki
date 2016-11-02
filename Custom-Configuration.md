@@ -43,9 +43,20 @@ var config = {
 ```
 
 ###Custom Certificates
-If you want a custom certificate path
-If you want custom headers, you can send a headers section in your configuration. If this is done, ALL headers will be overwritten with the exception of `X-Qlik-Xrfkey` as the cross side scripting xrfkey is handled by qrs-interact.
+If you want a custom certificate path, there are two ways to do this, provide the full path for a certificate `.pem` file and a key `.pem` file, or provide a path to a `.pfx` file with a passphrase.
 
+*.pem setup*
+```
+var config = {
+    hostname: 'someHost.domain.com',
+    headers: {
+        'Header1': value1,
+        'Header2': value2
+    }
+}
+```
+
+*.pfx setup*
 ```
 var config = {
     hostname: 'someHost.domain.com',
