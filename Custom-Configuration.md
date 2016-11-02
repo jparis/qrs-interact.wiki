@@ -43,15 +43,15 @@ var config = {
 ```
 
 ###Custom Certificates
-If you want a custom certificate path, there are two ways to do this, provide the full path for a certificate `.pem` file and a key `.pem` file, or provide a path to a `.pfx` file with a passphrase.
+If you want a custom certificate path, there are two ways to do this, provide the full path for a certificate `.pem` file and a key `.pem` file, or provide a path to a `.pfx` file and a passphrase.
 
 *.pem setup*
 ```
 var config = {
     hostname: 'someHost.domain.com',
-    headers: {
-        'Header1': value1,
-        'Header2': value2
+    certificates: {
+        certFile: 'C:/ProgramData/Qlik/Sense/Repository/Exported Certificates/.Local Certificates/client.pem',
+        keyFile: 'C:/ProgramData/Qlik/Sense/Repository/Exported Certificates/.Local Certificates/client_key.pem',
     }
 }
 ```
@@ -60,9 +60,9 @@ var config = {
 ```
 var config = {
     hostname: 'someHost.domain.com',
-    headers: {
-        'Header1': value1,
-        'Header2': value2
+    certificates: {
+        pfxFile: 'C:/temp/cert.pfx',
+        passphrase: correcthorsebatterystaple,
     }
 }
 ```
