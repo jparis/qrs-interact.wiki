@@ -37,3 +37,23 @@ instance1.Get('tag')
         console.log(error);
     });
 ```
+
+
+####Add a tag
+```
+var qrsInteract = require('qrs-interact');
+
+var instance2 = new qrsInteract("localhost");
+
+instance2.Post(
+    'tag',
+    {
+        id: "2454e69a-d2fe-4d1a-bc64-52c5b4232e87",
+        name: "testTag",
+        privileges: null
+    },
+    'json'
+).then(function (result) {
+    console.log(result.body);
+});
+```
