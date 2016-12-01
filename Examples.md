@@ -10,7 +10,7 @@ var instance1 = new qrsInteract("localhost");
 instance1.Get('user')
     .then(function(result)
     {
-        console.log(result);
+        console.log(result.body);
     })
     .catch(function(error)
     {
@@ -28,7 +28,7 @@ var instance1 = new qrsInteract("localhost");
 instance1.Get('tag')
     .then(function(result)
     {
-        result.forEach(function(element) {
+        result.body.forEach(function(element) {
             console.log(element.name)
         }, this);
     })
