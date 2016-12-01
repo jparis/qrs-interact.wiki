@@ -2,7 +2,7 @@ To use the qrs-interact module, first you must create a new instance.
 
 `var <variableName> = new qrsInteract(<someHostname>);`
 
-Once you have initialized an instance, GET, POST, PUT, and DELETE all return promises. They can be used as follows.
+Once you have initialized an instance, GET, POST, PUT, and DELETE all return promises. They can be used as follows. Note that the result has two properties, 'body' and 'statusCode'.
 
 ```
 <instanceName>.Get(<somePath>)
@@ -28,7 +28,8 @@ var instance1 = new qrsInteract("localhost");
 instance1.Get('about')
     .then(function(result)
     {
-        console.log(result);
+        console.log(result.statusCode);
+        console.log(result.body);
     })
     .catch(function(error)
     {
@@ -52,7 +53,7 @@ instance2.Post(
     },
     'json'
 ).then(function (result) {
-    console.log(result);
+    console.log(result.body);
 });
 ```
 
