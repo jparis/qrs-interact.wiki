@@ -41,6 +41,10 @@ In the command prompt window, type `npm init`.
 This will take you through a series of prompts. The values in `()` are default values, so you can just press `enter` if you want to use them.
 
 
+####Installing qrs-interact
+With the command prompt still open after typing `npm init`, type `npm install --save qrs-interact` then hit `enter`. qrs-interact is now installed!
+
+
 ####Opening Module in VS Code
 Once you've installed VS Code, NPM, and created a module, you can now open your module in VS Code. Open the VS Code application, and from the `File` menu, choose `Open Folder`. The folder name will appear on the left with one `package.json` file listed. Beside the folder name, click the icon that looks like a page with a `+` simple, the mouse over should say `New File`. You will need to name the file `index.js`. This is the file where you can start writing code.
 
