@@ -1,7 +1,7 @@
 The following here is some different examples of `index.js` files that perform various tasks.
 
 
-####Get and list all users  
+#### Get and list all users  
 ```
 var qrsInteract = require('qrs-interact');
 
@@ -19,7 +19,7 @@ instance1.Get('user')
 ```
 
 
-####Get and list all tag names  
+#### Get and list all tag names  
 ```
 var qrsInteract = require('qrs-interact');
 
@@ -39,7 +39,7 @@ instance1.Get('tag')
 ```
 
 
-####Add a tag
+#### Add a tag
 ```
 var qrsInteract = require('qrs-interact');
 
