@@ -5,9 +5,9 @@ The following here is some different examples of `index.js` files that perform v
 ```
 var qrsInteract = require('qrs-interact');
 
-var instance1 = new qrsInteract("localhost");
+var instance = new qrsInteract("localhost");
 
-instance1.Get('user')
+instance.Get('user')
     .then(function(result)
     {
         console.log(result.body);
@@ -23,9 +23,9 @@ instance1.Get('user')
 ```
 var qrsInteract = require('qrs-interact');
 
-var instance1 = new qrsInteract("localhost");
+var instance = new qrsInteract("localhost");
 
-instance1.Get('tag')
+instance.Get('tag')
     .then(function(result)
     {
         result.body.forEach(function(element) {
@@ -43,9 +43,9 @@ instance1.Get('tag')
 ```
 var qrsInteract = require('qrs-interact');
 
-var instance2 = new qrsInteract("localhost");
+var instance = new qrsInteract("localhost");
 
-instance2.Post(
+instance.Post(
     'tag',
     {
         id: "2454e69a-d2fe-4d1a-bc64-52c5b4232e87",
@@ -53,6 +53,26 @@ instance2.Post(
         privileges: null
     },
     'json'
+).then(function (result) {
+    console.log(result.body);
+});
+```
+
+
+#### Import an app
+```
+var qrsInteract = require('qrs-interact');
+var fs = require('fs');
+
+var fileName = "someLocationToAnApp";
+var appStream = fs.createReadStream(fileName);
+
+var instance = new qrsInteract("localhost");
+
+instance.Post(
+    'app/upload?name=' + "someAppName",
+    appStream,
+    'vnd.qlik.sense.app'
 ).then(function (result) {
     console.log(result.body);
 });
