@@ -59,6 +59,26 @@ instance.Post(
 ```
 
 
+#### Get and filter on users  
+```
+var qrsInteract = require('qrs-interact');
+
+var instance = new qrsInteract("localhost");
+
+instance.Get("user?filter=userDirectory eq 'myUserDirectory'")
+    .then(function(result)
+    {
+        result.body.forEach(function(element) {
+            console.log(element.name)
+        }, this);
+    })
+    .catch(function(error)
+    {
+        console.log(error);
+    });
+```
+
+
 #### Import an app
 ```
 var qrsInteract = require('qrs-interact');
