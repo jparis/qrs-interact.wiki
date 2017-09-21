@@ -6,9 +6,9 @@ The default configuration file with values is as follows:
     portNumber: 4242,
     virtualProxyPrefix: "",
     localCertPath: 'C:/ProgramData/Qlik/Sense/Repository/Exported Certificates/.Local Certificates',
-    repoAccount: 'UserDirectory=Internal;UserId=sa_repository',
+    repoAccount: 'UserDirectory=Internal;UserId=sa_api',
     repoAccountUserDirectory: 'INTERNAL',
-    repoAccountUserId: 'sa_repository',
+    repoAccountUserId: 'sa_api',
 }
 ```
 
