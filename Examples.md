@@ -79,6 +79,21 @@ instance.Get("user?filter=userDirectory eq 'myUserDirectory'")
 ```
 
 
+#### Trigger an app reload
+```
+var qrsInteract = require('qrs-interact');
+
+var instance = new qrsInteract("localhost");
+
+instance.Post(
+    'app/9bc937ab-2c73-421f-85b2-e8df144b019d/reload',
+    '',
+    'application/json'
+).then(function (result) {
+    console.log(result.body);
+});
+
+
 #### Import an app
 ```
 var qrsInteract = require('qrs-interact');
