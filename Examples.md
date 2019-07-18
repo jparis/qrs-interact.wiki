@@ -113,3 +113,34 @@ instance.Post(
     console.log(result.body);
 });
 ```
+
+
+#### Export an app
+```
+var qrsInteract = require('qrs-interact');
+var fs = require('fs');
+
+var appID = "someAppID";
+var token = "someRandomToken";
+
+var instance = new qrsInteract("localhost");
+
+var downloadPath = "";
+instance.Post(
+    '/app/' + appID + '/export/' + token,
+    {},
+    'json'
+).then(function(result) {
+    console.log(result.body);
+    downloadPath = result.body["downloadPath"];
+}).then(function() {
+    instance.Get(downloadPath)
+        .then(function(result) {
+            console.log(result.statusCode);
+            console.log(result.body);
+        })
+        .catch(function(error) {
+            console.log(error);
+        });
+});
+```
