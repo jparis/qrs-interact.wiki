@@ -101,17 +101,22 @@ var qrsInteract = require('qrs-interact');
 var fs = require('fs');
 
 var fileName = "someLocationToAnApp";
-var appStream = fs.createReadStream(fileName);
 
 var instance = new qrsInteract("localhost");
 
-instance.Post(
-    'app/upload?name=' + "someAppName",
-    appStream,
-    'vnd.qlik.sense.app'
-).then(function (result) {
-    console.log(result.body);
+fs.readFile(fileName, (err, data) => {
+    if (err) {
+        throw err;
+    }
+    instance.Post(
+        'app/upload?name=' + "someAppName",
+        data,
+        'application/vnd.qlik.sense.app'
+    ).then(function (result) {
+        console.log(result.body);
+    });
 });
+
 ```
 
 
@@ -127,7 +132,7 @@ var instance = new qrsInteract("localhost");
 
 var downloadPath = "";
 instance.Post(
-    '/app/' + appID + '/export/' + token,
+    'app/' + appID + '/export/' + token,
     {},
     'json'
 ).then(function(result) {
@@ -137,7 +142,16 @@ instance.Post(
     instance.Get(downloadPath)
         .then(function(result) {
             console.log(result.statusCode);
-            console.log(result.body);
+            fs.writeFile(fileName, app.body, {
+                flag: 'w'
+            }, function(err) {
+                if (err) {
+                    console.log("There was an error.")
+                    return;
+                }
+                console.log("Success!");
+                return;
+            });
         })
         .catch(function(error) {
             console.log(error);
