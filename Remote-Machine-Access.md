@@ -16,4 +16,5 @@ Your config will then look like:
         certFile: '/Users/eps/Documents/Certificates/qlikdemo.paris.lan/QlikCertificates/client.pem',
         keyFile: '/Users/eps/Documents/Certificates/qlikdemo.paris.lan/QlikCertificates/client_key.pem',
     }
-}```
+}
+```
