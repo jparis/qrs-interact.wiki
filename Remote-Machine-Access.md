@@ -9,12 +9,13 @@ and copy both `client.pem` and `client_key.pem`.
 You will want to put both these files on the server running `qrs-interact`.
 
 Your config will then look like:
-```var config = {
-    hostname: "qlikdemo.local",
+```
+var config = {
+  hostname: "yourhost.domain.com",
     portNumber: 4242,
     certificates: {
-        certFile: '/Users/eps/Documents/Certificates/qlikdemo.paris.lan/QlikCertificates/client.pem',
-        keyFile: '/Users/eps/Documents/Certificates/qlikdemo.paris.lan/QlikCertificates/client_key.pem',
+      certFile: '/some/path/to/certificates/client.pem',
+      keyFile: '/some/path/to/certificates/client_key.pem',
     }
 }
 ```
