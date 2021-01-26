@@ -127,6 +127,7 @@ var fs = require('fs');
 
 var appID = "someAppID";
 var token = "someRandomToken";
+var fileName = "exportedApp.qvf";
 
 var instance = new qrsInteract("localhost");
 
@@ -142,7 +143,7 @@ instance.Post(
     instance.Get(downloadPath)
         .then(function(result) {
             console.log(result.statusCode);
-            fs.writeFile(fileName, app.body, {
+            fs.writeFile(fileName, result.body, {
                 flag: 'w'
             }, function(err) {
                 if (err) {
